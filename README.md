@@ -12,7 +12,7 @@
 
 ###  Resume
 You can access my detailed resume here:  
-[Download Resume (PDF)](https://drive.google.com/file/d/1muawZ6WusKbFDsdTgfQC3OwgNDbvUZp4/view?usp=sharing)
+[Download Resume (PDF)](https://drive.google.com/file/d/1ti9FinYVRVfQQ5cf8ZXIGWxryc-fh5En/view?usp=drive_link)
 
 ---
 
